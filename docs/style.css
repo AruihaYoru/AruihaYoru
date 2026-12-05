@@ -380,6 +380,26 @@ body::after {
     margin-bottom: 0.5rem;
 }
 
+.mutual-link-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.mutual-link-header .inspiration-title {
+    margin-bottom: 0;
+}
+
+.mutual-link-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid var(--glass-border);
+}
+
 .inspiration-comment {
     font-size: 0.9rem;
     opacity: 0.7;
